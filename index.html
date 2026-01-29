@@ -1,12 +1,106 @@
-<!DOCTYPE html>
-<html lang='fr'>
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset='UTF-8'>
-    <title>blog_v2</title>
-    <link rel='stylesheet' href='assets/css/style.css'>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MovieBlog - A Showcase</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
-    <h1>Welcome to blog_v2</h1>
-    <script src='assets/js/app.js'></script>
+
+    <header class="main-header">
+        <div class="container">
+          <a class="logo">
+              <h2>MovieBlog</h2>
+          </a>
+  
+          <nav class="main-nav">
+              <ul>
+                  <li><a href="#featured">Featured</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="./content/login.html" class="login-link">Login</a></li>
+              </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container">
+        <section class="hero">
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1500">
+              <h1>Discover Your Next Favorite Film</h1>
+              <p>Welcome to MovieBlog, a curated collection of cinematic masterpieces, from timeless classics to modern blockbusters.</p>
+            </div>
+        </section>
+
+        <section id="featured" class="featured-movies">
+            <h2 data-aos="fade-right">Featured Movies</h2>
+            
+            <div class="movie-grid">
+              
+              <div class="movie-card" data-aos="fade-up">
+                <div class="movie-card-inner">
+                  <div class="movie-card-front">
+                    <img src="./assets/img/Inception.jpg" alt="Inception">
+                  </div>
+                  <div class="movie-card-back">
+                    <h5>Inception (2010)</h5>
+                    <p>A thief who steals corporate secrets through the use of dream-sharing technology.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="movie-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="movie-card-inner">
+                  <div class="movie-card-front">
+                    <img src="./assets/img/matrix2.jpg" alt="The Matrix">
+                  </div>
+                  <div class="movie-card-back">
+                    <h5>The Matrix (1999)</h5>
+                    <p>A computer hacker learns from mysterious rebels about the true nature of his reality.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="movie-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="movie-card-inner">
+                  <div class="movie-card-front">
+                    <img src="./assets/img/parasite.jpg" alt="Parasite">
+                  </div>
+                  <div class="movie-card-back">
+                    <h5>Parasite (2019)</h5>
+                    <p>Greed and class discrimination threaten the newly formed symbiotic relationship.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2 data-aos="fade-right">About MovieBlog</h2>
+            
+            <p data-aos="zoom-in">MovieBlog started as a simple project to explore the world of web development and share a passion for cinema. Our goal is to create a community of film lovers who can discover new movies, share their thoughts, and engage in discussions.</p>
+            
+            <p data-aos="zoom-in" data-aos-delay="100">This website is built with HTML, CSS, and a touch of JavaScript. While it's currently a static showcase, we plan to add more interactive features in the future, including user reviews, a rating system, and a dynamic database of movies.</p>
+        </section>
+
+      </main>
+
+      <footer class="main-footer">
+        <p>MovieBlog - A Project by a Film and Code Enthusiast.</p>
+        <p>
+          <a href="#">Back to top</a>
+        </p>
+      </footer>
+    
+    <script src="assets/js/app.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 120,
+            duration: 800,
+        });
+    </script>
 </body>
 </html>

@@ -1,1 +1,204 @@
-body { font-family: sans-serif; }
+/* General Body Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 2rem;
+}
+
+/* Header */
+.main-header {
+    background: #fff;
+    padding: 1rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    margin: 0;
+    color: #333;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li {
+    margin-left: 20px;
+}
+
+.main-nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.main-nav a:hover, .login-link:hover {
+    color: #007bff;
+}
+
+.login-link {
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    background: #333;
+    color: #fff;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+}
+
+/* =========================================
+   FEATURED MOVIES - FLIP CARD SECTION
+   ========================================= */
+.featured-movies {
+    padding: 2rem 0;
+}
+
+.featured-movies h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.movie-grid {
+    display: grid;
+    /* Grille responsive */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+/* 1. La Scène (Conteneur principal) */
+.movie-card {
+    background-color: transparent;
+    height: 400px; /* Hauteur fixe OBLIGATOIRE pour l'effet flip */
+    perspective: 1000px; /* Profondeur 3D */
+    border: none; /* On retire la bordure du conteneur pour la mettre sur les faces */
+    box-shadow: none;
+}
+
+/* 2. L'enveloppe interne (L'élément qui tourne) */
+.movie-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s; /* Vitesse de rotation */
+    transform-style: preserve-3d;
+}
+
+/* L'action au survol */
+.movie-card:hover .movie-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* 3. Styles communs Face Avant & Arrière */
+.movie-card-front, .movie-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden; /* Cache le dos */
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* FACE AVANT (Image) */
+.movie-card-front {
+    background-color: #fff;
+}
+
+.movie-card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* L'image remplit la carte sans être déformée */
+}
+
+/* FACE ARRIÈRE (Texte) */
+.movie-card-back {
+    background-color: #333; /* Fond sombre pour correspondre au thème Hero */
+    color: #fff;
+    transform: rotateY(180deg); /* Déjà tournée au départ */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    box-sizing: border-box; /* S'assure que le padding ne dépasse pas */
+}
+
+/* Style du texte à l'intérieur de la face arrière */
+.movie-card-back h5 {
+    margin-top: 0;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.movie-card-back p {
+    font-size: 1rem;
+    color: #ccc; /* Gris clair pour le texte sur fond sombre */
+    line-height: 1.5;
+}
+
+/* =========================================
+   END FLIP CARD SECTION
+   ========================================= */
+
+/* About Section */
+.about-section {
+    background: #fff;
+    padding: 2rem 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.about-section h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.about-section {
+    padding: 1rem;
+}
+
+/* Footer */
+.main-footer {
+    text-align: center;
+    padding: 2rem 0;
+    background: #333;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+.main-footer a {
+    color: #007bff;
+    text-decoration: none;
+}
